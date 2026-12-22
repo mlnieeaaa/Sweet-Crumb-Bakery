@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Sweet Crumb</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Rozha+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+ 
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg site-nav">
+    <div class="container position-relative">
+
+      <a class="navbar-brand brand" href="#">THE SWEET<br>CRUMB</a>
+
+      <button class="navbar-toggler ms-auto" type="button"
+              data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-lg-between" id="menu">
+        <ul class="navbar-nav gap-lg-4">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reward">Reward</a></li>
+        </ul>
+        <ul class="navbar-nav gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#menu-produk">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero__title" aria-label="Sweet Crumb">
+      <div class="hero__row" data-speed="0.25"><span>SWEET CRUMB SWEET CRUMB SWEET CRUMB</span></div>
+      <div class="hero__row" data-speed="-0.25"><span>SWEET CRUMB SWEET CRUMB SWEET CRUMB</span></div>
+      <div class="hero__row" data-speed="0.25"><span>SWEET CRUMB SWEET CRUMB SWEET CRUMB</span></div>
+
+      <img class="hero__img" src="croisant.png" alt="Croissant">
+    </div>
+
+    <div class="hero__cta container">
+      <p class="hero__tagline mb-0">Baked with love, served with joy</p>
+      <a href="#order" class="btn btn-pill">
+        <span class="btn-pill__dot"></span>Order Now
+      </a>
+    </div>
+  </header>
+
+  <section class="about-section" id="about">
+    <div class="about-content">
+        <p class="about-label">GET TO KNOW US</p>
+
+        <h2>Our Sweet Story</h2>
+
+        <p class="about-subtitle">
+            Where every bite tells a sweet story.
+        </p>
+
+        <p class="about-description">
+            Welcome to <b>The Sweet Crumb!</b> We are a bakery
+            created from a love of baking and a passion for
+            sharing happiness through delicious treats.
+
+            From delightful cakes and soft breads to delicious
+            pastries and sweet desserts, every creation is
+            carefully made with quality ingredients, love,
+            and attention to detail.
+
+            We believe that every little moment deserves
+            something sweet. Whether it's a special celebration,
+            a gift for someone you love, or simply a treat
+            for yourself, we're here to make your day sweeter.
+        </p>
+
+        <div class="about-values">
+            <div>
+                <h3>♡</h3>
+                <h4>Made with Love</h4>
+                <p>Every treat is made with care and passion.</p>
+            </div>
+
+            <div>
+                <h3>✧</h3>
+                <h4>Quality Ingredients</h4>
+                <p>Only the best ingredients for every bite.</p>
+            </div>
+
+            <div>
+                <h3>♡</h3>
+                <h4>Sweet Happiness</h4>
+                <p>Bringing sweetness to your special moments.</p>
+            </div>
+        </div>
+
+        <a href="#menu-produk" class="about-button">
+            Explore Our Menu
+        </a>
+    </div>
+</section>
+
+<section class="category-section" id="menu-produk">
+  <div class="container">
+
+    <div class="text-center category-heading" id="category-heading">
+      <p class="category-subtitle">OUR COLLECTION</p>
+      <h2>Explore Our Menu</h2>
+      <p>Discover our freshly baked selections.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+  <div class="col-12 col-sm-6 col-md-3" id="pastry-category">
+  <div class="card category-card h-100 border-0"
+       onclick="showPastry()" style="cursor: pointer;">
+
+    <img src="pastryy.jpg" class="card-img-top" alt="Pastry">
+
+    <div class="card-body text-center">
+      <h3 class="card-title">Pastry</h3>
+    </div>
+
+  </div>
+</div>
+
+<div id="pastry-menu" class="mt-5" style="display: none;">
+
+  <div class="text-center category-heading">
+    <p class="category-subtitle">OUR PASTRY</p>
+    <h2>Pastry Collection</h2>
+    <p>Freshly baked pastries made with love.</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-sm-6 col-md-3">
+    <div class="card pastry-card">
+        <img src="PASTRY/krosang.png" alt="Croissant">
+
+        <div class="card-body text-center">
+            <h4>Croissant</h4>
+            <p class="product-price">Rp18.000</p>
+
+            <button class="cart-btn" onclick="addToCart('Croissant', 18000)">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+            </button>
+        </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="Cromboloni C.png" alt="Cromboloni">
+
+        <div class="card-body text-center"> 
+        <h4>Cromboloni</h4>
+        <p class="product-price">Rp25.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Cromboloni', 25000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/Cinnamon Roll.png" alt="Cinnamon Roll">
+
+        <div class="card-body text-center"> 
+           <h4>Cinnamon Roll</h4>
+        <p class="product-price">Rp15.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Cinnamon Roll', 15000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/danish_pastry.png" alt="Danish Pastry">
+        
+        <div class="card-body text-center"> 
+           <h4>Danish Pastry</h4>
+        <p class="product-price">Rp17.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Danish Pastry', 17000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/pain_au_chocolat.png" alt="Pain au Chocolat">
+
+        <div class="card-body text-center"> 
+         <h4>Pain au Chocolat</h4>
+        <p class="product-price">Rp19.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Pain Au Chocolat', 19000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/cuaks.png" alt="Choux">
+
+         <div class="card-body text-center"> 
+        <h4>Choux</h4>
+        <p class="product-price">Rp16.5000</p>
+
+        <button class="cart-btn" onclick="addToCart('Choux', 16500)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/eclair.png" alt="Eclair">
+
+        <div class="card-body text-center">
+        <h4>Éclair</h4>
+        <p class="product-price">Rp18.000</p>
+
+        <button class="cart-btn" onclick="addToCart('Eclair', 18000)">
+          <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/egg_tart.png" alt="Egg Tart">
+
+        <div class="card-body text-center"> 
+        <h4>Egg Tart</h4>
+        <p class="product-price">Rp10.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Egg Tart', 10000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/canele.png" alt="Canele">
+
+        <div class="card-body text-center"> 
+        <h4>Canelé</h4>
+        <p class="product-price">Rp25.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Canelé', 25000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="PASTRY/Croffle.png" alt="Croffle">
+
+        <div class="card-body text-center"> 
+        <h4>Croffle</h4>
+        <p class="product-price">Rp8.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Croffle', 8000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="text-center mt-4">
+    <button class="btn pastry-back-btn" onclick="hidePastry()">
+      ← Back to Categories
+    </button>
+  </div>
+
+</div>
+
+<div class="col-12 col-sm-6 col-md-3" id="cake-category">
+  <div class="card category-card h-100 border-0"
+       onclick="showCake()" style="cursor: pointer;">
+    <img src="cakee.jpg" class="card-img-top" alt="Cake">
+    <div class="card-body text-center">
+      <h3 class="card-title">Cake</h3>
+    </div>
+  </div>
+</div>
+
+<div id="cake-menu" class="mt-5" style="display: none;">
+
+  <div class="text-center category-heading">
+    <p class="category-subtitle">OUR CAKE</p>
+    <h2>Cake Collection</h2>
+    <p>Delicious cakes made with love.</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="stbr_shortcake.png" alt="Strawberry Shortcake">
+        
+        <div class="card-body text-center"> 
+        <h4>Strawberry Shortcake</h4>
+        <p class="product-price">Rp35.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('strawberry shortcake', 35000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="cheesecake.png" alt="Cheesecake">
+
+        <div class="card-body text-center"> 
+        <h4>Cheesecake</h4>
+        <p class="product-price">Rp30.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Cheesecake', 30000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="tiramisu.png" alt="Tiramisu Cake">
+
+        <div class="card-body text-center"> 
+        <h4>tiramisu Cake</h4>
+        <p class="product-price">Rp32.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Tiramisu Cake', 32000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="banana.png" alt="Banana Cake">
+
+        <div class="card-body text-center"> 
+        <h4>Banana Cake</h4>
+        <p class="product-price">Rp20.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Banana Cake', 20000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="redvelvet.png" alt="Red Velvet Cake">
+
+        <div class="card-body text-center"> 
+        <h4>Red Velvet Cake</h4>
+        <p class="product-price">Rp35.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Red Velvet Cake', 35000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="blackforest.png" alt="Black Forest">
+
+        <div class="card-body text-center"> 
+        <h4>Black Forest</h4>
+        <p class="product-price">Rp30.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Black Forest', 30000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="roll_cake.png" alt="Bolu Gulung">
+        
+        <div class="card-body text-center"> 
+        <h4>Bolu Gulung</h4>
+        <p class="product-price">Rp18.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Bolu Gulung', 18000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="rainbowcake.png" alt="Rainbow Cake">
+
+        <div class="card-body text-center"> 
+        <h4>Rainbow Cake</h4>
+        <p class="product-price">Rp28.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Rainbow Cake', 28000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="brownie.png" alt="Brownies">
+
+        <div class="card-body text-center"> 
+        <h4>Brownies</h4>
+        <p class="product-price">Rp22.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Brownies', 22000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="fruitcake.png" alt="Fruit Cake">
+
+        <div class="card-body text-center"> 
+        <h4>Fruit Cake</h4>
+        <p class="product-price">Rp25.0000</p>
+
+        <button class="cart-btn" onclick="addToCart('Fruit Cake', 25000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="text-center mt-4">
+    <button class="btn pastry-back-btn" onclick="hideCake()">
+      ← Back to Categories
+    </button>
+  </div>
+
+</div>
+
+<div class="col-12 col-sm-6 col-md-3" id="bread-category">
+  <div class="card category-card h-100 border-0"
+       onclick="showBread()" style="cursor: pointer;">
+    <img src="bread.jpg" class="card-img-top" alt="Bread">
+    <div class="card-body text-center">
+      <h3 class="card-title">Bread</h3>
+    </div>
+  </div>
+</div>
+
+  <div id="bread-menu" class="mt-5" style="display: none;">
+
+  <div class="text-center category-heading">
+    <p class="category-subtitle">OUR BREAD</p>
+    <h2>Bread Collection</h2>
+    <p>Freshly baked breads made with love.</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="whitebread.png" alt="White Bread">
+
+        <div class="card-body text-center"> 
+        <h4>White Bread</h4>
+        <p class="product-price">Rp28.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('White Bread', 28000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="baguette.png" alt="Baguette">
+        
+        <div class="card-body text-center">
+        <h4>Baguette</h4>
+        <p class="product-price">Rp27.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Baguette', 27000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="garlic bread.png" alt="Garlic Bread">
+
+        <div class="card-body text-center">
+        <h4>Garlic Bread</h4>
+        <p class="product-price">Rp20.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Garlic Bread', 20000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="brioche.png" alt="Brioche">
+        
+        <div class="card-body text-center">
+        <h4>Brioche</h4>
+        <p class="product-price">Rp6.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Brioche', 6000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="butter bread.png" alt="Butter Bread">
+
+        <div class="card-body text-center">
+        <h4>Butter Bread</h4>
+        <p class="product-price">Rp18.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Butter Bread', 18000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="cheese bread.png" alt="Cheese Bread">
+
+        <div class="card-body text-center">
+        <h4>Cheese Bread</h4>
+        <p class="product-price">Rp17.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Cheese Bread', 17000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="salt bread.png" alt="Salt Bread">
+
+        <div class="card-body text-center">
+        <h4>Salt Bread</h4>
+        <p class="product-price">Rp10.000 </p>
+        
+        <button class="cart-btn" onclick="addToCart('Salt Bread', 10000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="french boule.png" alt="French Boule">
+
+        <div class="card-body text-center">
+        <h4>French Boule</h4>
+        <p class="product-price">Rp30.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('French Boule', 30000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="focaccia.png" alt="Focaccia">
+
+        <div class="card-body text-center">
+        <h4>Focaccia</h4>
+        <p class="product-price">Rp23.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Focaccia', 23000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="panettone.png" alt="Panettone">
+
+        <div class="card-body text-center">
+        <h4>Panettone</h4>
+        <p class="product-price">Rp35.000 </p>
+        
+        <button class="cart-btn" onclick="addToCart('Panettone', 35000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="text-center mt-4">
+    <button class="btn pastry-back-btn" onclick="hideBread()">
+      ← Back to Categories
+    </button>
+  </div>
+
+</div>
+
+<div class="col-12 col-sm-6 col-md-3" id="sweets-category">
+  <div class="card category-card h-100 border-0"
+       onclick="showSweets()" style="cursor: pointer;">
+    <img src="Cookiess.jpg" class="card-img-top" alt="Sweets">
+    <div class="card-body text-center">
+      <h3 class="card-title">Sweets</h3>
+    </div>
+  </div>
+</div>
+
+<div id="sweets-menu" class="mt-5" style="display: none;">
+
+  <div class="text-center category-heading">
+    <p class="category-subtitle">OUR SWEETS</p>
+    <h2>Sweets Collection</h2>
+    <p>Sweet treats made with love.</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="millecrepe_choco.png" alt="Mille Crepes">
+
+        
+        <div class="card-body text-center">
+        <h4>Mille Crepes</h4>
+        <p class="product-price">Rp15.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Mille Crepes', 15000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="mochi.png" alt="Mochi">
+
+        <div class="card-body text-center">
+        <h4>Mochi</h4>
+        <p class="product-price">Rp8.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Mochi', 8000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="cokolatbib_bukis.png" alt="Soft Cookies">
+        
+        <div class="card-body text-center">
+        <h4>Soft Cookies</h4>
+        <p class="product-price">Rp15.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Soft Cookies', 15000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="brookies.png" alt="Brookies">
+
+        
+        <div class="card-body text-center">
+        <h4>Brookies</h4>
+        <p class="product-price">Rp18.500 </p>
+
+        <button class="cart-btn" onclick="addToCart('Brookies', 18500)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="choco_macarons.png" alt="Macarons">
+        
+        <div class="card-body text-center">
+        <h4>Macarons</h4>
+        <p class="product-price">Rp13.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Macarons', 13000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="creme_brulee.png" alt="Creme Brulee">
+        
+        <div class="card-body text-center">
+        <h4>Creme Brulee</h4>
+        <p class="product-price">Rp22.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Creme Brulee', 22000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="lava_cake.png" alt="Lava Cake">
+        
+        <div class="card-body text-center">
+        <h4>Lava Cake</h4>
+        <p class="product-price">Rp25.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Lava Cake', 25000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="dubai_chewy.png" alt="Dubai Chewy Cookie">
+        
+        <div class="card-body text-center">
+        <h4>Dubai Chewy Cookie</h4>
+        <p class="product-price">Rp20.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Dubai Chewy Cookie', 20000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="churos.png" alt="Churros">
+        
+        <div class="card-body text-center">
+        <h4>Churros</h4>
+        <p class="product-price">Rp15.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Churros', 15000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card pastry-card">
+        <img src="pudding.png" alt="Pudding">
+        
+        <div class="card-body text-center">
+        <h4>Pudding</h4>
+        <p class="product-price">Rp12.000 </p>
+
+        <button class="cart-btn" onclick="addToCart('Pudding', 12000)">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+        </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="text-center mt-4">
+    <button class="btn pastry-back-btn" onclick="hideSweets()">
+      ← Back to Categories
+    </button>
+  </div>
+
+</div>
+
+
+<section class="reward-section" id="reward">
+    <div class="reward-container">
+
+        <p class="reward-label">A LITTLE GIFT FOR YOU</p>
+        <h2>Sweet Crumb Rewards</h2>
+
+        <p class="reward-subtitle">
+            Every purchase brings you closer to a lovely gift!
+            Collect points and exchange them for exclusive merchandise.
+        </p>
+
+        <div class="reward-info">
+            <h3>How to Get Rewards?</h3>
+            <p>
+                Every purchase at The Sweet Crumb earns you points.
+                Collect your points and exchange them for your favorite gifts!
+            </p>
+            <div class="reward-point">
+                <span>Every Rp10.000 purchase</span>
+                <strong>10 Points</strong>
+            </div>
+        </div>
+
+        <h3 class="reward-heading">Choose Your Favorite Gift</h3>
+
+        <div class="reward-grid">
+
+            <div class="reward-card">
+                <img src="Mug.png" alt="Cute Mug">
+                <h3>Cute Mug</h3>
+                <p>100 Points</p>
+            </div>
+
+            <div class="reward-card">
+                <img src="Payung.png" alt="Sweet Umbrella">
+                <h3>Sweet Umbrella</h3>
+                <p>200 Points</p>
+            </div>
+
+            <div class="reward-card">
+                <img src="tumbler.png" alt="Cute Tumbler">
+                <h3>Cute Tumbler</h3>
+                <p>250 Points</p>
+            </div>
+
+            <div class="reward-card">
+                <img src="tote_bag.png" alt="Sweet Tote Bag">
+                <h3>Sweet Tote Bag</h3>
+                <p>150 Points</p>
+            </div>
+
+            <div class="reward-card">
+                <img src="keychain.png" alt="Cute Keychain">
+                <h3>Cute Keychain</h3>
+                <p>50 Points</p>
+            </div>
+
+            <div class="reward-card">
+                <img src="notebook.png" alt="Sweet Notebook">
+                <h3>Sweet Notebook</h3>
+                <p>100 Points</p>
+            </div>
+
+        </div>
+
+        <div class="reward-note">
+            <h3>Ready to Collect Your Rewards?</h3>
+            <p>
+                Keep shopping, collect more points, and treat yourself
+                to something sweet from The Sweet Crumb!
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="order-section" id="order">
+  <div class="container">
+
+    <div class="text-center category-heading">
+      <p class="category-subtitle">THE SWEET CRUMB</p>
+      <h2>Order & Payment</h2>
+      <p>Complete your order and enjoy our freshly baked treats.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-7">
+        <div class="order-card">
+
+          <h3>Customer Information</h3>
+
+          <form id="orderForm">
+
+            <label>Full Name</label>
+            <input type="text" id="customerName"
+              class="form-control mb-3"
+              placeholder="Enter your name" required>
+
+            <label>WhatsApp Number</label>
+            <input type="tel" id="customerPhone"
+              class="form-control mb-3"
+              placeholder="08xxxxxxxxxx" required>
+
+            <label>Email</label>
+            <input type="email" id="customerEmail"
+              class="form-control mb-3"
+              placeholder="Enter your email">
+
+            <label>Delivery Address</label>
+            <textarea id="customerAddress"
+              class="form-control mb-3"
+              placeholder="Enter your address"
+              rows="3"></textarea>
+
+            <h3 class="mt-4">Delivery Method</h3>
+
+            <select id="deliveryMethod"
+              class="form-select mb-3">
+              <option value="Delivery">Delivery</option>
+              <option value="Pick Up">Pick Up</option>
+            </select>
+
+            <h3 class="mt-4">Payment Method</h3>
+
+            <div class="payment-option">
+              <label>
+                <input type="radio" name="payment"
+                  value="QRIS" required>
+                QRIS
+              </label>
+            </div>
+
+            <div class="payment-option">
+              <label>
+                <input type="radio" name="payment"
+                  value="Bank Transfer">
+                Bank Transfer
+              </label>
+            </div>
+
+            <div class="payment-option">
+              <label>
+                <input type="radio" name="payment"
+                  value="E-Wallet">
+                E-Wallet
+              </label>
+            </div>
+
+            <div class="payment-option">
+              <label>
+                <input type="radio" name="payment"
+                  value="Cash">
+                Cash (Pick Up)
+              </label>
+            </div>
+
+            <div class="payment-details mt-3">
+              <h4>Payment Details</h4>
+              <p>QRIS / Bank / E-Wallet payment details
+                will be provided by the store.</p>
+            </div>
+
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="order-card">
+
+          <h3>Order Summary</h3>
+
+          <div id="orderItems">
+            <p class="text-muted">
+              Your cart is currently empty.
+            </p>
+          </div>
+
+          <hr>
+
+          <div class="d-flex justify-content-between">
+            <span>Subtotal</span>
+            <strong id="orderSubtotal">Rp0</strong>
+          </div>
+
+          <div class="d-flex justify-content-between mt-2">
+            <span>Delivery Fee</span>
+            <strong id="deliveryFee">Rp0</strong>
+          </div>
+
+          <hr>
+
+          <div class="d-flex justify-content-between">
+            <h4>Total</h4>
+            <h4 id="orderTotal">Rp0</h4>
+          </div>
+
+          <button type="button"
+            class="btn btn-order w-100 mt-4"
+            onclick="placeOrder()">
+            Place Order
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="faq-section" id="faq">
+    <div class="faq-container">
+
+        <p class="faq-label">NEED SOME HELP?</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p class="faq-subtitle">
+            Everything you need to know about The Sweet Crumb.
+        </p>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can I place an order?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    You can choose your favorite products,
+                    add them to your cart, and proceed to checkout.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What payment methods are available?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    We accept bank transfers and e-wallet payments.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I order cakes for special occasions?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes! You can order cakes for birthdays,
+                    celebrations, and other special moments.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you offer delivery services?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes, we provide delivery services to selected areas.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Are your products freshly made?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes! Our products are freshly prepared
+                    with quality ingredients.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
